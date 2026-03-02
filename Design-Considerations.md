@@ -23,7 +23,8 @@ I am using this website to display all my work and previous projects in a single
     - must see movie's website from year 10 
 
 - font family; Monospace - Lucida Console
-- color pallet; #E5DDE7 #A69CA9 #8A7890 ##423a45
+- font-size: 15px and 30px
+- color pallet; #E5DDE7 #A69CA9 #8A7890 #423a45
 - inspiration; https://andrew3d.carbonmade.com/about 
 - background ( general information ) 
 
