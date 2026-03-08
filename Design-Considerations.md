@@ -22,11 +22,10 @@ I am using this website to display all my work and previous projects in a single
 - projects
     - must see movie's website from year 10 
 
-- font family; Monospace - Lucida Console
+- font family: Monospace - Lucida Console
 - font-size: 15px and 30px
-- color pallet; #E5DDE7 #A69CA9 #8A7890 #423a45
-- inspiration; https://andrew3d.carbonmade.com/about 
-- background ( general information ) 
+- color pallet: #E5DDE7 #A69CA9 #8A7890 #423a45
+- background:( general information ) 
 
 ## Implications
 
@@ -43,4 +42,4 @@ I am using this website to display all my work and previous projects in a single
 ### Usability
 >Usability is about ensuring the outcome is easy to use
 
->I will address this by setting up my website in a  way that is easy to navigate, this includes a navigation bar, clear descriptions and organized resources. 
+>I will address this by setting up my website in a  way that is easy to navigate, this includes a navigation bar, clear descriptions and organized links. 
