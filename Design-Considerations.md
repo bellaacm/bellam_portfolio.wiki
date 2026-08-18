@@ -32,14 +32,14 @@ I am using this website to display all my work and previous projects in a single
 ### Aesthetics
 >Aesthetics is about ensuring the outcome feels and looks good
 
->I will address this by making the color scheme and elements of my web page cohesive 
+>I will address this by making the color scheme and elements of my web page cohesive
 
 ### Functionality
 >Functionality is about ensuring the outcome works as intended 
 
->I will address this by making sure my code works well with no bugs
+>I will address this by making sure my code has no bugs and each function works according to it's intended purpose. To achieve this I will actively test my code through out the coding process, check for any errors ( images not appearing, links not working, etc. ) and work on them accordingly. Regularly checking my website while coding will give me give me a good reference to work from. 
 
 ### Usability
 >Usability is about ensuring the outcome is easy to use
 
->I will address this by setting up my website in a  way that is easy to navigate, this includes a navigation bar, clear descriptions and organized links. 
+>I will address this by setting up my website in a way that is easy to navigate, this includes a navigation bar, clear descriptions and organized links. 
